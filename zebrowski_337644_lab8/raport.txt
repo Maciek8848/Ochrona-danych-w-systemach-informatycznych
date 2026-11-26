@@ -1,0 +1,25 @@
+Zadanie 1
+p = 1048601, q = 1398107
+d = 1396416556673
+Czas faktoryzacji = 0.093212 s
+Tekst jawny = Klucz RSA o długości 41 bitów rozkładasz na czynniki w ułamku sekundy. Bezpieczne RSA ma co najmniej 2048 bitów.
+
+Dla 2048-bitowego n dzielenie próbne wymagałoby sprawdzania dużo więcej dzielników, czyli około 2^1024 kandydatów; jest to obliczeniowo niewykonalne.
+
+Zadanie 2
+Weryfikacja dokumentów:
+faktura.txt: BŁĄD
+protokol.txt: OK
+regulamin.txt: BŁĄD
+umowa.txt: OK
+Podpis przed zmianą: OK
+Podpis po zmianie bajtu: BŁĄD
+Poprawny podpis mówi że dane są zgodne z kluczem, ale nie potwierdza tożsamości podpisującego, jeśli klucz publiczny pochodzi z niezaufanego źródła.
+
+Zadanie 3
+L dla paczka.bin: 256
+L dla odpowiedz.bin: 384
+
+tekst: Gratulacje, paczka odszyfrowana poprawnie.
+Kopia paczka.bin ze zmienionym bajtem kryptogramu została odrzucona z powodu błędnego tagu.
+AES szyfruje plik, bo jest szybki i obsługuje dane o dowolnej długości. RSA służy tylko do zaszyfrowania krótkiego klucza AES.
